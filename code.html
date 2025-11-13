@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beyond Reality - XR Design Company</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .gradient-text {
+        background: linear-gradient(90deg, #00FFFF, #FF00FF, #8A2BE2);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        text-fill-color: transparent;
+      }
+      .glassmorphism-button {
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid transparent;
+        background-clip: padding-box;
+        position: relative;
+      }
+      .glassmorphism-button::before {
+        content: '';
+        position: absolute;
+        top: 0; right: 0; bottom: 0; left: 0;
+        z-index: -1;
+        margin: -1px;
+        border-radius: inherit;
+        background: linear-gradient(to right, #00FFFF, #FF00FF, #8A2BE2);
+      }
+      .animated-gradient-bg {
+        width: 200%;
+        height: 200%;
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        z-index: -1;
+        background: radial-gradient(circle at 20% 20%, #8A2BE2, transparent 50%),
+                    radial-gradient(circle at 80% 30%, #FF00FF, transparent 50%),
+                    radial-gradient(circle at 50% 80%, #00FFFF, transparent 50%);
+        animation: rotateGradient 20s linear infinite;
+      }
+      @keyframes rotateGradient {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#7c3bed",
+              "background-light": "#f7f6f8",
+              "background-dark": "#0D0D0D",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col dark group/design-root overflow-hidden">
+<!-- Animated Gradient Background -->
+<div class="animated-gradient-bg"></div>
+<!-- Fixed Top App Bar -->
+<header class="fixed top-0 left-0 right-0 z-10 bg-black/30 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<div class="text-white flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-3xl">all_inclusive</span>
+</div>
+<h2 class="text-[#F5F5F5] text-lg font-bold leading-tight tracking-[-0.015em] flex-1">XR Labs</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-[#F5F5F5] gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex flex-1 flex-col justify-center px-4 pt-20 pb-10">
+<!-- Hero Section -->
+<div class="flex flex-col items-center justify-center text-center flex-grow">
+<h1 class="text-white tracking-tighter text-6xl font-black leading-tight px-4 pb-4 gradient-text">Beyond Reality</h1>
+<p class="text-[#A9A9A9] text-lg font-light leading-normal pb-8 px-4 max-w-sm">Creating immersive experiences that transcend the ordinary and redefine interaction.</p>
+<div class="flex px-4 py-3 justify-center w-full">
+<button class="glassmorphism-button flex w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 text-[#F5F5F5] text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Explore Works</span>
+</button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="flex flex-col items-center justify-center mt-auto pt-16">
+<p class="text-[#A9A9A9] text-sm font-normal leading-normal pb-2">Scroll to Discover</p>
+<span class="material-symbols-outlined text-[#A9A9A9]">expand_more</span>
+</div>
+</main>
+<!-- Below the Fold Content -->
+<div class="w-full bg-background-dark px-4 py-12">
+<!-- Project 1 -->
+<div class="mb-12">
+<div class="aspect-video w-full overflow-hidden rounded-xl bg-gray-800 mb-4">
+<img class="h-full w-full object-cover" data-alt="A person wearing a VR headset is silhouetted against a vibrant, abstract digital background of swirling blue and purple lights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3jyx-x7NoCWkph3MzhfBS84k54i1Ak-So835tqmR1-SZUxD0v93p-ByH6SvC5zlCHPm1mh8YeyK4SD3VpJyAQlb21up1z2cbwdL5uUDmdccWNR37v3IMczSRpJ9jf_wWsi3Xgf3VRpTkBuV7YTnYkGe_KIKOmRcFaYWM6SZ246pR6MPRSsC8x2u8V8R8LV1M4cgjyDYVCddWjPyDJUuGQBC0NI8NZXUd-vr4zUXw6MOzUNydANLLFGWtOVNkn9P4UGdX2oODShKOc"/>
+</div>
+<h3 class="text-2xl font-bold text-[#F5F5F5] mb-1">Project Nebula</h3>
+<p class="text-[#A9A9A9] text-base font-light">An immersive journey through a procedurally generated cosmos in virtual reality.</p>
+</div>
+<!-- Project 2 -->
+<div class="mb-12">
+<div class="aspect-video w-full overflow-hidden rounded-xl bg-gray-800 mb-4">
+<img class="h-full w-full object-cover" data-alt="A futuristic interactive installation with glowing geometric shapes and lines projected onto a dark room, where people can walk through and interact with the light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9S4_7i2KmJG3M_dJwuv6LKJQKgaKhH0wdUVQpB1rQU8s_r18ViQ5GIsw_mSmuaYHBAIzj88fRqYrUlNsYkuOJbpD_8AQddEeElgAzPMAR2tCjxIuEt2Ruw6V32XaU7P42a1O4DSW35BKAEihtcql6TV02lMjjRIEz6NX-6Sus3WARuzFqk-xo5mLRsEhV31tHIjM275w5GEpasosG3-onX6RDQ3aFHKTmd78TPCN32j9meyV3n6zxLBlayKmFWavymfrRvZHBLxfT"/>
+</div>
+<h3 class="text-2xl font-bold text-[#F5F5F5] mb-1">Kinetic Echoes</h3>
+<p class="text-[#A9A9A9] text-base font-light">An interactive light and sound installation that responds to human movement.</p>
+</div>
+<!-- Services Section -->
+<div class="pt-8">
+<h2 class="text-3xl font-bold text-center text-[#F5F5F5] mb-8">Our Capabilities</h2>
+<div class="space-y-4">
+<div class="rounded-lg p-4 bg-white/5 border border-white/10">
+<h4 class="font-bold text-[#F5F5F5]">XR Development</h4>
+<p class="text-[#A9A9A9] text-sm font-light">Building breathtaking virtual and augmented reality applications from the ground up.</p>
+</div>
+<div class="rounded-lg p-4 bg-white/5 border border-white/10">
+<h4 class="font-bold text-[#F5F5F5]">Interactive Installations</h4>
+<p class="text-[#A9A9A9] text-sm font-light">Designing and engineering physical spaces that react and engage with visitors.</p>
+</div>
+<div class="rounded-lg p-4 bg-white/5 border border-white/10">
+<h4 class="font-bold text-[#F5F5F5]">Spatial Design</h4>
+<p class="text-[#A9A9A9] text-sm font-light">Crafting the architecture of digital worlds for intuitive and meaningful interaction.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>
